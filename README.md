@@ -114,7 +114,7 @@ related_events:
 
 ```markdown
 ---
-name: 최예리
+name: 홍길동
 type: maker
 order: 5
 intro: 한 줄 소개 (카드에 인용으로 표시)
@@ -139,7 +139,7 @@ A. ...
 - **links 플랫폼**: `github` `linkedin` `twitter` `discord`
 - 영어는 `en.md` — frontmatter `name`·`intro`(영문) + 본문(영문 인터뷰).
 - ⚠️ **이메일·전화번호는 절대 넣지 마세요.** 이 저장소는 공개예요.
-- 멤버가 나가면 그 폴더를 지우면 돼요.
+- 멤버가 나가면 `ko.md`에 `published: false`, `listed: false`, `featured: false`를 설정하고 `order`를 지워요. 기존 프로필 번호는 보존하고 공개 페이지에서는 제외해요.
 
 조직 연락처 allowlist 등 공개 콘텐츠 연락처 보호 규칙은
 [`docs/CONTENT_PRIVACY.md`](docs/CONTENT_PRIVACY.md)를 따릅니다.

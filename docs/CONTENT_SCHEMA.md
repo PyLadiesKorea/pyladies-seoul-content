@@ -19,6 +19,7 @@ README의 이벤트 번들 작성 규칙 중 폴더 slug와 필수 한국어 파
 - 각 이벤트 번들 폴더에는 일반 파일 `ko.md`가 반드시 있어야 한다.
 - `events/`의 직계 파일과 번들 내부의 이미지·`en.md`·하위 항목은 이 검사의
   대상이 아니다.
+- 탈퇴한 멤버는 `published: false`, `listed: false`, `featured: false`로 설정한다. 이전 행사 기록은 유지하고 공개 프로필과 추천 목록에서 제외한다.
 - 검사는 외부 package 없이 Python 표준 라이브러리만 사용해야 한다.
 - 위반 시 규칙 ID와 저장소 상대 경로를 출력하고 0이 아닌 상태로 종료한다.
 - pull request와 `main`·`dev` push의 기존 content validation workflow에서
@@ -39,9 +40,10 @@ README의 이벤트 번들 작성 규칙 중 폴더 slug와 필수 한국어 파
   2. 차화영
   3. 백찬희
   4. 최혜림
-  5. 최예리
+
 - `members/pyladies-seoul`처럼 `listed: false`인 번들은 이 목록과 순서 검사의
   대상이 아니다.
+- 탈퇴한 멤버는 `published: false`, `listed: false`, `featured: false`로 설정한다. 이전 행사 기록은 유지하고 공개 프로필과 추천 목록에서 제외한다.
 
 ## 검증표
 

@@ -83,6 +83,69 @@ class EventContentSchemaValidationTests(unittest.TestCase):
         self.assertIn("events/invalid-folder/ko.md", rendered)
 
 
+class GallerySchemaValidationTests(unittest.TestCase):
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        self.gallery = self.root / "gallery"
+        self.bundle = self.gallery / "20260815-pycon-kr"
+        self.bundle.mkdir(parents=True)
+        (self.bundle / "ko.md").write_text(
+            "---\ntitle: 부스\npublished: true\n---\n", encoding="utf-8"
+        )
+        (self.bundle / "pixel.webp").touch()
+
+    def assert_rejected(self, *paths):
+        output = io.StringIO()
+        self.assertEqual(run_validation(self.root, stream=output), 1)
+        for path in paths:
+            self.assertIn(
+                f"CONTENT-SCHEMA-002 {path.relative_to(self.root)} ", output.getvalue()
+            )
+
+    def test_allows_approved_art_with_or_without_translation(self):
+        self.assertEqual(run_validation(self.root, stream=io.StringIO()), 0)
+        (self.bundle / "en.md").write_text(
+            "---\ntitle: Booth\n---\n", encoding="utf-8"
+        )
+        self.assertEqual(run_validation(self.root, stream=io.StringIO()), 0)
+
+    def test_requires_korean_metadata_and_pixel_art(self):
+        files = self.bundle / "ko.md", self.bundle / "pixel.webp"
+        for file in files:
+            file.unlink()
+        self.assert_rejected(*files)
+
+    def test_rejects_extra_files_and_directories(self):
+        original = self.bundle / "photo.jpg"
+        draft = self.gallery / "draft.webp"
+        nested = self.bundle / "drafts"
+        original.touch()
+        draft.touch()
+        nested.mkdir()
+        self.assert_rejected(original, draft, nested)
+
+    def test_rejects_bad_slug_and_symlinks(self):
+        bad_slug = self.gallery / "invalid"
+        linked_bundle = self.gallery / "20260816-linked"
+        linked_file = self.bundle / "en.md"
+        bad_slug.mkdir()
+        linked_bundle.symlink_to(self.bundle)
+        linked_file.symlink_to(self.bundle / "ko.md")
+        self.assert_rejected(bad_slug, linked_bundle, linked_file)
+
+    def test_rejects_invalid_calendar_date(self):
+        invalid = self.gallery / "20260230-day"
+        self.bundle.rename(invalid)
+        self.assert_rejected(invalid)
+
+    def test_rejects_symlinked_gallery_root(self):
+        self.gallery.rename(self.root / "private")
+        self.gallery.symlink_to(self.root / "private")
+        self.assert_rejected(self.gallery)
+
+
 class CurrentRepositorySchemaTests(unittest.TestCase):
     def test_all_current_event_bundles_match_the_schema(self):
         repository_root = Path(__file__).resolve().parent.parent

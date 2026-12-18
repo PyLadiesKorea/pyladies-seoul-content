@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
-"""Validate the minimal filesystem schema for public event bundles."""
+"""Validate the filesystem schema for public event and gallery bundles."""
 
 import argparse
 import re
 import sys
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 from typing import Iterable, TextIO
 
 EVENTS_DIRECTORY = "events"
-EVENT_BUNDLE_PATTERN = re.compile(
+BUNDLE_PATTERN = re.compile(
     r"^[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*$"
 )
 RULE_ID = "CONTENT-SCHEMA-001"
+GALLERY_RULE_ID = "CONTENT-SCHEMA-002"
 
 
 @dataclass(frozen=True)
@@ -36,7 +38,7 @@ def scan_event_bundles(root: Path) -> list[SchemaViolation]:
     violations = []
     for bundle in event_bundle_directories(root):
         relative_bundle = bundle.relative_to(root)
-        if EVENT_BUNDLE_PATTERN.fullmatch(bundle.name) is None:
+        if BUNDLE_PATTERN.fullmatch(bundle.name) is None:
             violations.append(
                 SchemaViolation(RULE_ID, relative_bundle, "invalid-event-slug")
             )
@@ -53,13 +55,57 @@ def scan_event_bundles(root: Path) -> list[SchemaViolation]:
     return violations
 
 
+def scan_gallery_bundles(root: Path) -> list[SchemaViolation]:
+    gallery = root / "gallery"
+    if gallery.is_symlink() or (gallery.exists() and not gallery.is_dir()):
+        return [SchemaViolation(GALLERY_RULE_ID, Path("gallery"), "invalid-gallery")]
+    if not gallery.exists():
+        return []
+
+    violations = []
+    required = {"ko.md", "pixel.webp"}
+    allowed = required | {"en.md"}
+    for bundle in sorted(gallery.iterdir()):
+        relative = bundle.relative_to(root)
+        if (
+            bundle.is_symlink()
+            or not bundle.is_dir()
+            or not BUNDLE_PATTERN.fullmatch(bundle.name)
+        ):
+            violations.append(
+                SchemaViolation(GALLERY_RULE_ID, relative, "invalid-bundle")
+            )
+            continue
+        try:
+            date.fromisoformat(bundle.name[:8])
+        except ValueError:
+            violations.append(
+                SchemaViolation(GALLERY_RULE_ID, relative, "invalid-date")
+            )
+        files = set()
+        for path in sorted(bundle.iterdir()):
+            if path.is_symlink() or not path.is_file() or path.name not in allowed:
+                violations.append(
+                    SchemaViolation(
+                        GALLERY_RULE_ID, path.relative_to(root), "unexpected-file"
+                    )
+                )
+            else:
+                files.add(path.name)
+        for name in sorted(required - files):
+            violations.append(
+                SchemaViolation(GALLERY_RULE_ID, relative / name, "missing-file")
+            )
+    return violations
+
+
 def run_validation(root: Path, stream: TextIO = sys.stdout) -> int:
     root = root.resolve()
     bundles = list(event_bundle_directories(root))
-    violations = scan_event_bundles(root)
+    violations = scan_event_bundles(root) + scan_gallery_bundles(root)
     if not violations:
         print(
-            f"Content schema validation passed: {len(bundles)} event bundle(s).",
+            f"Content schema validation passed: {len(bundles)} event bundle(s) and gallery checked.",
             file=stream,
         )
         return 0

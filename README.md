@@ -9,6 +9,7 @@
 content/
 ├── events/     이벤트  (하나당 폴더)
 ├── stories/    활동 후기·이야기
+├── gallery/    갤러리 픽셀 그림
 ├── members/    멤버    (하나당 폴더)
 ├── about/      행동강령 등
 └── thanks/     후원·자원봉사·기여 감사 인사
@@ -154,6 +155,24 @@ related_events:
 - `linkedin_posts` 목록에 글마다 고유한 `id`, 분류 `group`, 작성자 `author`, 게시 추정일 `date`, 원문 `url`, 제목 `title`, 요약 `summary`를 적어요. 게시일은 한국 시간 기준으로 적어요.
 - 참가 후기는 `attendee`, 발표 후기는 `speaker`, 자원봉사와 부스 운영 후기는 `volunteer`, 관련 글은 `related`로 구분해요.
 - [영문 파일](stories/20261218-pyladies-con-asia-2026-linkedin/en.md)의 `linkedin_posts`에는 같은 `id`를 키로 써서 `title`과 `summary`를 번역해요. 작성자 표기가 다르면 `author`도 적어요.
+
+---
+
+## 갤러리에 픽셀 그림 올리기
+
+AI로 만든 픽셀 그림은 공개할 최종본을 확인한 뒤 올려요. 이 저장소는 공개되어 있으니 원본 사진과 작업 중인 시안은 저장소 밖에 보관해 주세요. `published: false`로 설정해도 저장소에서는 파일이 보여요.
+
+그림마다 `gallery/20260815-pycon-kr-booth/`처럼 날짜와 영문 이름으로 폴더를 만들어요. 완성한 그림은 `pixel.webp`로 저장하고, 같은 폴더에 `ko.md`를 작성해요.
+
+```markdown
+---
+title: 파이콘 한국 2026 서울 챕터 부스
+published: true
+event: 20260815-pycon-kr-2026
+---
+```
+
+`published`에는 따옴표 없이 `true`를 써요. 연결할 행사가 있으면 `event`에 행사 폴더 이름을 적고, 없으면 그 줄을 빼요. 영문 제목은 같은 폴더의 `en.md`에 `---`로 감싼 `title`만 적으면 돼요.
 
 ---
 

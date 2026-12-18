@@ -21,7 +21,7 @@ class ContentPrivacyValidationTests(unittest.TestCase):
         return path
 
     def test_allows_reviewed_organization_contacts(self):
-        for category in ("about", "events", "members", "stories", "thanks"):
+        for category in ("about", "events", "gallery", "members", "stories", "thanks"):
             self.write_markdown(
                 f"{category}/official/ko.md",
                 "\n".join(
@@ -36,7 +36,7 @@ class ContentPrivacyValidationTests(unittest.TestCase):
         self.assertEqual(scan_tree(self.root), [])
 
     def test_rejects_personal_email_in_every_public_content_category(self):
-        categories = ("about", "events", "members", "stories", "thanks")
+        categories = ("about", "events", "gallery", "members", "stories", "thanks")
         for category in categories:
             self.write_markdown(f"{category}/example/ko.md", "person@example.com")
 
@@ -59,7 +59,7 @@ class ContentPrivacyValidationTests(unittest.TestCase):
         self.assertEqual([item.rule_id for item in violations], ["CONTENT-PII-001"])
 
     def test_rejects_phone_number_in_every_public_content_category(self):
-        categories = ("about", "events", "members", "stories", "thanks")
+        categories = ("about", "events", "gallery", "members", "stories", "thanks")
         for category in categories:
             self.write_markdown(f"{category}/example/ko.md", "010-1234-5678")
 

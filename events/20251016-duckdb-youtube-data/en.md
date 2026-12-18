@@ -39,7 +39,7 @@ First-come, first-served, limited to **20 participants**
 
 ### Payment
 
-- Toss Bank 1001-0090-0506 (Account holder: Sujin Yoon)
+- Toss Bank 1001-0090-0506 (Account holder: Soojin Yoon)
 - If you’re unable to pay the participation fee, please contact us at **seoul@pyladies.com**.
 
 ## Recommended For

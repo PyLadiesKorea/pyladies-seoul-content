@@ -9,6 +9,8 @@ image: cover.webp
 published: true
 ---
 
+## PyLadies Con Asia 2026
+
 PyLadies Con Asia 2026은 아시아 각지의 여성 파이썬 개발자들이 기술과 커리어, 커뮤니티 운영 경험을 나누는 컨퍼런스예요. 서울 챕터가 11월 29일 오전 10시 30분부터 오후 6시까지 서울 역삼 센터필드 EAST 18층에서 행사를 열어요.
 
 ## 오프닝과 키노트

@@ -3,6 +3,8 @@ title: PyLadies Con Asia 2026
 location: 18F, Centerfield EAST, Yeoksam, Seoul
 ---
 
+## PyLadies Con Asia 2026
+
 PyLadies Con Asia 2026 brings together women who use Python across Asia to share technical work, career experiences and ways to run a community. PyLadies Seoul hosts the conference on November 29 from 10:30 am to 6 pm KST on the 18th floor of Centerfield EAST in Yeoksam, Seoul.
 
 ## Opening and keynote

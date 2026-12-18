@@ -8,6 +8,8 @@ image: cover.webp
 published: true
 ---
 
+## PyLadiesCon 2026
+
 PyLadiesCon 2026은 12월 5일부터 7일까지 전 세계 PyLadies 챕터가 여러 언어와 시간대에 걸쳐 함께 여는 온라인 컨퍼런스예요. 서울 챕터는 6일 메인 무대에서 패널 토론과 챕터 소개 영상으로 참여해요.
 
 ## 파이썬으로 익숙한 문제를 새롭게 푸는 방법

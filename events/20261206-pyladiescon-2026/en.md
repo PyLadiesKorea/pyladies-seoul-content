@@ -3,6 +3,8 @@ title: PyLadiesCon 2026 panel and Seoul chapter introduction
 location: Online
 ---
 
+## PyLadiesCon 2026
+
 PyLadiesCon brings PyLadies chapters from around the world together online across languages and time zones from December 5 to 7, 2026. On December 6, PyLadies Seoul takes part in a panel and shares a chapter video on the main stage.
 
 ## Rethinking familiar problems with Python

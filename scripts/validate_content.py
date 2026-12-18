@@ -18,6 +18,7 @@ ALLOWED_ORGANIZATION_EMAILS = frozenset(
 PUBLIC_CONTENT_DIRECTORIES = (
     "about",
     "events",
+    "gallery",
     "members",
     "stories",
     "thanks",
@@ -48,9 +49,14 @@ class Violation:
 def markdown_files(root: Path) -> Iterable[Path]:
     for directory_name in PUBLIC_CONTENT_DIRECTORIES:
         content_directory = root / directory_name
+        # Gallery links are rejected by the schema check. Never read their targets.
+        if directory_name == "gallery" and content_directory.is_symlink():
+            continue
         if not content_directory.is_dir():
             continue
         for path in sorted(content_directory.rglob("*.md")):
+            if directory_name == "gallery" and (path.is_symlink() or not path.is_file()):
+                continue
             if ".git" not in path.parts:
                 yield path
 

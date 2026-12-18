@@ -4,7 +4,7 @@
 
 ## 범위
 
-- `about/`, `events/`, `members/`, `stories/`, `thanks/`의 공개 Markdown 콘텐츠
+- `about/`, `events/`, `gallery/`, `members/`, `stories/`, `thanks/`의 공개 Markdown 콘텐츠
 - pull request와 `main`·`dev` push에서 실행되는 자동 검사
 - 현재 파일뿐 아니라 새로 추가하거나 수정하는 파일
 

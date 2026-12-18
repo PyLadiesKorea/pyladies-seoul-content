@@ -1,3 +1,10 @@
 .DS_Store
 .env
 __pycache__/
+
+# Only final gallery artwork and captions belong in the public repository.
+/gallery/**
+!/gallery/*/
+!/gallery/*/ko.md
+!/gallery/*/en.md
+!/gallery/*/pixel.webp

@@ -3,6 +3,8 @@ title: English Interview & Speech Study (Cohort 3)
 location: Seoul
 ---
 
+We collected applications for the first two cohorts through Google Forms only. The announcement below is for the third cohort, which began on May 11, 2025.
+
 **PyLadies Seoul English Interview Study Group: Cohort 3**
 We’re starting the 3rd round of our English interview study group!
 This is an 8-week intensive program for women who are preparing for domestic or international job interviews, or simply want to improve their English speaking skills.

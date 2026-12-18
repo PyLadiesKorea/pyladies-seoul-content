@@ -1,6 +1,7 @@
 ---
 title: 문수영 님의 커리어 세미나, 생물학도에서 개발팀 리더로
 type: seminar
+additional_types: [networking]
 start: 2026-09-05 14:00
 end: 2026-09-05 15:30
 location: 서울 라임비즈 대치동 B04호

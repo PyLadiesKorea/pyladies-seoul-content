@@ -1,12 +1,24 @@
 ---
 title: PyCon KR 2025 참여
-type: networking
+type: conference
 start: 2025-08-16 09:30
 end: 2025-08-16 18:00
+location: 서울 동국대학교
 image: cover.webp
 published: true
 links:
 - instagram: https://www.instagram.com/p/DMOyOlnSSJP/
 ---
 
-4분의 Organizer와 2분의 자원봉사자가 PyCon KR 2025의 PyLadies Seoul 부스 운영을 진행했습니다.
+[파이콘 한국](https://2025.pycon.kr/)은 파이썬 사용자들이 발표와 실습을 통해 서로의 경험을 나누는 컨퍼런스예요. 2025년 8월 15일부터 17일까지 서울 동국대학교에서 열렸어요. PyLadies Seoul은 커뮤니티 부스를 운영하고 참가자들과 함께 점심을 먹는 자리를 마련했어요.
+
+## 커뮤니티 부스
+
+- 8월 16일, 서울 챕터 운영진 네 명과 자원봉사자 두 명이 함께 부스를 운영했어요.
+- 부스를 찾은 분들에게 여성 개발자들이 파이썬을 함께 배우는 모임을 소개하고, 서울 챕터에 참여하는 방법을 안내했어요.
+
+## PyLadies Seoul과 함께하는 열린 점심
+
+- [열린 점심](https://2025.pycon.kr/sponsors/bffaf54f-687e-4fd2-95dc-eccfd1fa756b)은 참가자와 운영진이 한 테이블에서 식사하며 서로 알아가는 소규모 모임이었어요.
+- 8월 16일 오전 11시 30분부터 낮 12시 30분까지 동국대학교 신공학관 5층 5143호에서 한 시간 동안 진행했어요.
+- 운영진을 포함한 정원은 10명이었어요. 신청서에 원하는 점심 메뉴와 함께하고 싶은 이유를 적어 미리 신청하는 방식이었어요.

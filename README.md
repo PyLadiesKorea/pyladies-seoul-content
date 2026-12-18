@@ -66,6 +66,16 @@ content/
 
 4. **사진**은 폴더에 같이 넣고(예: `poster.png`) `image:` 에 파일명을 적어요. 이미지는 언어 공통 — 한 번만.
 
+본문은 `##`로 활동별 소제목을 나누고 그 안에서 필요한 경우 `###`를 써요. 시간과 장소, 참여 방법은 해당 활동 아래에 적어요.
+
+스토리의 `related_events`나 행사의 `related_stories` 중 한쪽에만 폴더 이름을 적으면 두 페이지가 서로 연결돼요. 여러 후기가 있는 행사라면 `ko.md`의 앞부분에 이렇게 적어요.
+
+```yaml
+related_stories:
+  - 20261109-pycon-tw-2026-recap-csy
+  - 20261110-pycontw-2026-review-luna
+```
+
 ### 이벤트 필드 (`ko.md` frontmatter)
 
 | 필드 | 뜻 | 필수 |
@@ -79,6 +89,8 @@ content/
 | `image` | 폴더 안 사진 파일명, 또는 전체 URL | |
 | `published` | `true` 공개 / `false` 숨김 | ✅ |
 | `links` | 신청/외부 링크 목록 | |
+| `ladies_exclusive` | 공지에서 여성만 참여할 수 있다고 명시한 행사에만 `true`로 설정 | |
+| `related_stories` | 이 행사와 연결할 스토리 폴더 이름 목록 | |
 
 - **type**: `workshop` `seminar` `tutorial` `study` `bookclub` `networking` `conference` `other`
 - **links 플랫폼**: `meetup` `eventus` `instagram` `twitter` `linkedin`

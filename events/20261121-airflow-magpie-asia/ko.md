@@ -8,6 +8,16 @@ image: cover.webp
 published: true
 ---
 
-서울에서 열린 밋업의 라이트닝 토크에서 PyLadies와 서울 챕터를 소개했어요. 스터디와 워크숍에서 함께 배우는 모습과 11월 29일 컨퍼런스에서 다룰 주제를 전했어요.
+Apache Airflow & Magpie Asia Meetup은 아시아의 데이터 엔지니어와 오픈소스 기여자들이 서울에서 만나 데이터 처리 작업을 자동화하고 오픈소스를 운영한 경험을 나눈 행사였어요. PyLadies Seoul은 라이트닝 토크로 참여했어요.
 
-위 시간은 밋업 전체 일정이에요. [발표 자료](https://airflow-20261121.pyladies-slides.pages.dev/)와 [주최 측의 현장 기록](https://discourse.airflow-kr.org/t/apache-airflow-magpie-asia-meetup/658)을 볼 수 있어요.
+## 밋업 프로그램
+
+- 11월 21일 오전 10시부터 오후 5시까지 서울 엘리스랩 강남에서 열렸어요. 이 시간은 밋업 전체 일정이었어요.
+- 키노트와 여섯 개의 기술 발표에서 Apache Airflow로 데이터 파이프라인을 만든 사례와 Apache Magpie로 오픈소스 관리 업무를 도운 사례를 다뤘어요.
+- 참가자들이 처음으로 코드 변경을 제안해 보는 스프린트도 열렸어요. [주최 측의 현장 기록](https://discourse.airflow-kr.org/t/apache-airflow-magpie-asia-meetup/658)에 당일 프로그램과 사진이 담겼어요.
+
+## PyLadies Seoul 라이트닝 토크
+
+- 라이트닝 토크는 짧은 시간에 한 가지 주제를 소개하는 순서였어요. 이날 두 발표 중 하나를 맡아 약 5분간 PyLadies와 서울 챕터를 소개했어요.
+- 여성들이 파이썬을 함께 배우는 스터디와 Django에 직접 기여해 본 워크숍, 서로의 발표에 피드백을 나눈 모임을 소개했어요.
+- [발표 자료](https://airflow-20261121.pyladies-slides.pages.dev/)에서 가오슝 챕터의 디스코드 봇과 이미지 인식 모델을 다룬 발표를 미리 소개하며 참가자들을 11월 29일 [PyLadies Con Asia](/ko/events/2026/pyladies-con-asia/)에 초대했어요.

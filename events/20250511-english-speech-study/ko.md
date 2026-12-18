@@ -4,7 +4,7 @@ type: study
 start: 2025-05-11 20:00
 end: 2025-05-11 21:00
 image: cover.webp
-published: true
+published: false
 ---
 
 

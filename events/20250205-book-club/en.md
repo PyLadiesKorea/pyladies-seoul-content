@@ -31,7 +31,7 @@ Don't worry if you haven't finished the entire book! Just come prepared with:
 
 - **Date & Time** Wednesday, February 5th, 2025, at 8:00 PM KST
 - **Location** Private voice channel in PyLadies Seoul [Discord Server](https://discord.com/invite/Rx47jxtq2W)
-- After joining the Discord server, you'll be granted access to the private channel based on the nickname you provided in your RSVP. Please join the Discord server by 6 PM on Tuesday, February 3rd (the day before our first meeting) to ensure smooth access and participation!
+- After joining the Discord server, you'll be granted access to the private channel based on the nickname you provided in your RSVP. Please join the Discord server by 6 PM on February 3rd to ensure smooth access and participation!
 - **Who Can Join** Open to all women
 - **Participation Fee** 5,000 KRW (Toss Bank: 1001-0090-0506, Recipient: Yoon Sujin)
 - If you're facing financial difficulties with the participation fee, please reach out to us at seoul@pyladies.com

@@ -5,13 +5,13 @@ location: Room B04, Lime Biz Daechi, Seoul
 
 ## From biology to leading a development team
 
-Sooyoung Moon, AI Pack Team Lead at Upstage, shared how she went from studying biology to writing software. She described the steps she took to find a role that suited her and what changed when she moved from individual contributor to manager.
+Sooyoung Moon, AI Pack Team Lead at Upstage, shares how she went from studying biology to writing software. She describes the steps she took to find a role that suited her and what changed when she moved from individual contributor to manager.
 
 ## Using AI in a team
 
-Sooyoung showed how she connected AI agents to the collaboration tools her team already used. Her goal was to spend less time answering the same questions and handling routine tasks.
+Sooyoung shows how she connects AI agents to the collaboration tools her team already uses. The goal is to spend less time answering the same questions and handling routine tasks.
 
-The seminar was for people exploring a new job or career, developers considering their first management role and anyone looking to reduce repetitive work on a team.
+This seminar is for people exploring a new job or career, developers considering their first management role and anyone looking to reduce repetitive work on a team.
 
 ## Schedule
 
@@ -26,4 +26,4 @@ The seminar was for people exploring a new job or career, developers considering
 - Capacity of 20, with spots filled in order of registration
 - Admission of KRW 10,000
 
-Participants registered on [Meetup](https://www.meetup.com/seoul-pyladies-meetup/events/316288084/). Students and job seekers could attend for free by indicating their status in the “Payment Status” field on the form.
+Registration is through [Meetup](https://www.meetup.com/seoul-pyladies-meetup/events/316288084/). Students and job seekers can attend for free by indicating their status in the “Payment Status” field on the form.

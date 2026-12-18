@@ -18,9 +18,11 @@ links:
 
 **JetBrains AI의 Cheuk Ting Ho에게 직접 듣는 '대체되지 않는 개발자'로 살아남는 법**
 
-AI가 코드를 짜는 시대, 개발자의 역할은 어떻게 변화할까요?
+AI가 코드를 짜는 시대, 개발자의 역할은 어떻게 달라질까요?
 
-JetBrains AI Developer Advocate이자 Python Software Foundation 이사인 Cheuk Ting Ho가 직접 들려주는 AI 시대 개발자 생존 전략! AI가 정말 잘하는 것과 여전히 부족한 것을 명확히 구분하고, 실제 개발자들이 AI를 어떻게 활용하는지 생생한 사례를 공유합니다. 더 나아가 AI 시대에 여성 개발자가 가진 강점까지 함께 이야기합니다. AI 도구를 처음 접하는 분부터 이미 활용 중인 분까지, 모든 여성분들을 환영합니다!
+JetBrains AI Developer Advocate이자 Python Software Foundation 이사인 Cheuk Ting Ho가 AI의 강점과 한계를 짚어 봐요. 개발자들이 코드를 작성할 때 AI를 어떻게 활용하는지 실제 사례를 소개하고, AI 시대에 여성 개발자가 발휘할 수 있는 강점도 함께 이야기해요.
+
+AI 도구를 처음 접하는 분부터 이미 업무에 활용하고 있는 분까지, 관심 있는 여성이라면 누구나 환영해요.
 
 ## 다룰 주제
 
@@ -50,7 +52,7 @@ JetBrains AI Developer Advocate이자 Python Software Foundation 이사인 Cheuk
 ### 입금 방법
 
 - 토스뱅크 1001-0090-0506 윤수진
-- 금전적 상황 등의 이유로 참가비를 입금하기 어려운 상황이라면 따로 연락 바랍니다. (seoul@pyladies.com)
+- 참가비가 부담되면 따로 연락해 주세요. (seoul@pyladies.com)
 
 ## 타임테이블
 
@@ -74,7 +76,7 @@ JetBrains AI Developer Advocate이자 Python Software Foundation 이사인 Cheuk
 
 ### 참고 사항
 
-- 간단한 저녁 식사가 제공됩니다:)
-- 실시간 자막을 준비할 예정이지만 기본적으로 영어로 진행된다는 점 참고 부탁드립니다.
+- 간단한 저녁 식사를 준비해요.
+- 강연은 영어로 진행해요. 실시간 자막도 준비할 예정이에요.
 
-궁금한 사항이 있으시면 언제든지 seoul@pyladies.com으로 문의해 주세요. 밋업 메시지는 확인이 느립니다! 감사합니다.
+궁금한 점은 seoul@pyladies.com으로 문의해 주세요. 밋업 메시지는 확인이 늦어질 수 있어요.

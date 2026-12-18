@@ -118,6 +118,14 @@ related_events:
 - `related_events`: **관련 이벤트 폴더 이름** 목록. 여기 한 번만 적으면 → 이벤트 페이지엔 "Related Stories", 스토리 페이지엔 "Related Events"가 **자동으로 양방향 표시**돼요.
 - 파일명(폴더명)은 이벤트처럼 `날짜-영문제목` 권장.
 
+### 링크드인 후기 모음
+
+[2026 아시아 컨퍼런스 후기 모음](stories/20261218-pyladies-con-asia-2026-linkedin/ko.md)처럼 스토리의 `ko.md`에 `related_events`와 `linkedin_posts`를 함께 적어요. 행사 상세에서는 분류별로 원문을 펼쳐 볼 수 있고, 스토리에서는 글마다 요약을 함께 보여 줘요.
+
+- `linkedin_posts` 목록에 글마다 고유한 `id`, 분류 `group`, 작성자 `author`, 게시 추정일 `date`, 원문 `url`, 제목 `title`, 요약 `summary`를 적어요. 게시일은 한국 시간 기준으로 적어요.
+- 참가 후기는 `attendee`, 발표 후기는 `speaker`, 자원봉사와 부스 운영 후기는 `volunteer`, 관련 글은 `related`로 구분해요.
+- [영문 파일](stories/20261218-pyladies-con-asia-2026-linkedin/en.md)의 `linkedin_posts`에는 같은 `id`를 키로 써서 `title`과 `summary`를 번역해요. 작성자 표기가 다르면 `author`도 적어요.
+
 ---
 
 ## 새 멤버 추가

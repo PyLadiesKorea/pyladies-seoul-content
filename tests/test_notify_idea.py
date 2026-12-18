@@ -52,6 +52,15 @@ class IdeaTests(unittest.TestCase):
         notify(event(), "", client)
         client.assert_not_called()
 
+    def test_connects_direct_messages_are_not_sent_twice(self):
+        client = MagicMock()
+        for title in (
+            "[Connects 모임 제안] 스터디",
+            "[Connects Meetup idea] Study group",
+        ):
+            notify(event(title=title), WEBHOOK, client)
+        client.assert_not_called()
+
     def test_wrong_channel_does_not_receive_an_idea(self):
         client = MagicMock()
         client.return_value.getresponse.return_value = response(

@@ -66,19 +66,33 @@ content/
 
 4. **사진**은 폴더에 같이 넣고(예: `poster.png`) `image:` 에 파일명을 적어요. 이미지는 언어 공통 — 한 번만.
 
+본문은 `##`로 활동별 소제목을 나누고 그 안에서 필요한 경우 `###`를 써요. 시간과 장소, 참여 방법은 해당 활동 아래에 적어요.
+
+스토리의 `related_events`나 행사의 `related_stories` 중 한쪽에만 폴더 이름을 적으면 두 페이지가 서로 연결돼요. 여러 후기가 있는 행사라면 `ko.md`의 앞부분에 이렇게 적어요.
+
+```yaml
+related_stories:
+  - 20261109-pycon-tw-2026-recap-csy
+  - 20261110-pycontw-2026-review-luna
+```
+
 ### 이벤트 필드 (`ko.md` frontmatter)
 
 | 필드 | 뜻 | 필수 |
 |------|-----|------|
 | `title` | 한글 제목 | ✅ |
 | `type` | 아래 종류 중 하나 | ✅ |
-| `start` | 시작 `YYYY-MM-DD HH:MM` (한국시간) | ✅ |
+| `start` | 시작 `YYYY-MM-DD HH:MM` (한국시간) | 활동 기록만 있는 경우 생략 |
+| `recorded_on` | 모임 날짜를 모를 때 첫 기록의 날짜 `YYYY-MM-DD`. 목록에는 기록 월만 표시해요. | |
+| `reviews` | 외부 행사 후기와 관련 글 목록 | |
 | `end` | 종료 시각 | |
 | `location` | 장소 | |
 | `price` | 참가비(원). 무료면 비워둠 | |
 | `image` | 폴더 안 사진 파일명, 또는 전체 URL | |
 | `published` | `true` 공개 / `false` 숨김 | ✅ |
 | `links` | 신청/외부 링크 목록 | |
+| `ladies_exclusive` | 공지에서 여성만 참여할 수 있다고 명시한 행사에만 `true`로 설정 | |
+| `related_stories` | 이 행사와 연결할 스토리 폴더 이름 목록 | |
 
 - **type**: `workshop` `seminar` `tutorial` `study` `bookclub` `networking` `conference` `other`
 - **links 플랫폼**: `meetup` `eventus` `instagram` `twitter` `linkedin`
@@ -106,6 +120,23 @@ related_events:
 - `related_events`: **관련 이벤트 폴더 이름** 목록. 여기 한 번만 적으면 → 이벤트 페이지엔 "Related Stories", 스토리 페이지엔 "Related Events"가 **자동으로 양방향 표시**돼요.
 - 파일명(폴더명)은 이벤트처럼 `날짜-영문제목` 권장.
 
+### 행사에 외부 후기 연결하기
+
+[스터디 예시](events/20250109-fluent-python-study/ko.md)처럼 행사의 `ko.md`에 `reviews` 목록을 적어요. 각 글에 `id`, `author`, `date`, `title`, `url`을 넣고 `group`으로 구분해요. 직접 참여한 글은 `review`, 짧은 언급은 `related`예요. 발표나 부스 등으로 나눈 모음 글과 함께 보여 줄 때는 아래 분류도 쓸 수 있어요.
+
+- `en.md`의 `reviews`에 같은 `id`를 키로 적고 제목과 필요한 작성자 표기를 번역해요.
+- 영문판이나 연재 글은 같은 항목의 `sources` 목록에 `url`, `label`, `label_en`을 넣어요.
+- [대만 파이콘 예시](events/20261017-pycon-taiwan-2026/ko.md)처럼 이미 등록된 스토리의 링크드인 버전이라면 `story`에 스토리 폴더 이름을 적어요. 스토리가 공개되면 해당 카드 아래에 링크가 붙어요.
+- 날짜가 없는 모임은 `start`와 `end`를 생략하고 `recorded_on`에 첫 활동 기록이 올라온 날짜를 적어요.
+
+### 링크드인 후기 모음
+
+[2026 아시아 컨퍼런스 후기 모음](stories/20261218-pyladies-con-asia-2026-linkedin/ko.md)처럼 스토리의 `ko.md`에 `related_events`와 `linkedin_posts`를 함께 적어요. 행사 상세에서는 분류별로 원문을 펼쳐 볼 수 있고, 스토리에서는 글마다 요약을 함께 보여 줘요.
+
+- `linkedin_posts` 목록에 글마다 고유한 `id`, 분류 `group`, 작성자 `author`, 게시 추정일 `date`, 원문 `url`, 제목 `title`, 요약 `summary`를 적어요. 게시일은 한국 시간 기준으로 적어요.
+- 참가 후기는 `attendee`, 발표 후기는 `speaker`, 자원봉사와 부스 운영 후기는 `volunteer`, 관련 글은 `related`로 구분해요.
+- [영문 파일](stories/20261218-pyladies-con-asia-2026-linkedin/en.md)의 `linkedin_posts`에는 같은 `id`를 키로 써서 `title`과 `summary`를 번역해요. 작성자 표기가 다르면 `author`도 적어요.
+
 ---
 
 ## 새 멤버 추가
@@ -114,7 +145,7 @@ related_events:
 
 ```markdown
 ---
-name: 최예리
+name: 홍길동
 type: maker
 order: 5
 intro: 한 줄 소개 (카드에 인용으로 표시)
@@ -139,7 +170,7 @@ A. ...
 - **links 플랫폼**: `github` `linkedin` `twitter` `discord`
 - 영어는 `en.md` — frontmatter `name`·`intro`(영문) + 본문(영문 인터뷰).
 - ⚠️ **이메일·전화번호는 절대 넣지 마세요.** 이 저장소는 공개예요.
-- 멤버가 나가면 그 폴더를 지우면 돼요.
+- 멤버가 나가면 `ko.md`에 `published: false`, `listed: false`, `featured: false`를 설정하고 `order`를 지워요. 기존 프로필 번호는 보존하고 공개 페이지에서는 제외해요.
 
 조직 연락처 allowlist 등 공개 콘텐츠 연락처 보호 규칙은
 [`docs/CONTENT_PRIVACY.md`](docs/CONTENT_PRIVACY.md)를 따릅니다.

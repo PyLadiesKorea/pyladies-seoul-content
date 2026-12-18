@@ -1,0 +1,25 @@
+name: Share new meetup ideas on Discord
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    if: >-
+      github.repository == 'PyLadiesKorea/pyladies-seoul-content' &&
+      github.event.issue.user.type == 'User' &&
+      (startsWith(github.event.issue.title, '[모임 제안] ') ||
+       startsWith(github.event.issue.title, '[Meetup idea] '))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Share the issue link in ideas
+        env:
+          IDEAS_WEBHOOK_URL: ${{ secrets.IDEAS_WEBHOOK_URL }}
+        run: python3 scripts/notify_idea.py

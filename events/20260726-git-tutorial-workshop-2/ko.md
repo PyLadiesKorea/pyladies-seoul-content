@@ -1,6 +1,7 @@
 ---
 title: 깃 튜토리얼 워크샵 (2회차)
 type: workshop
+additional_types: [tutorial]
 start: 2026-07-26 13:00
 end: 2026-07-26 17:00
 location: 신림 관악청년청

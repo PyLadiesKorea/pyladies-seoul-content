@@ -1,6 +1,7 @@
 ---
 title: PyLadies Con Asia 2026
 type: conference
+additional_types: [tutorial]
 start: 2026-11-29 10:30
 end: 2026-11-29 18:00
 location: 서울 역삼 센터필드 EAST 18층

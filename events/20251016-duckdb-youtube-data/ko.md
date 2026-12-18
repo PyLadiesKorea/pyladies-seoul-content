@@ -1,6 +1,6 @@
 ---
 title: 'DuckDB 실전 활용: 바이브 코딩을 활용한 대규모 유튜브 데이터 수집부터 분석까지'
-type: seminar
+type: workshop
 start: 2025-10-16 19:00
 end: 2025-10-16 21:00
 location: 리네트워크

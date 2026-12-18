@@ -1,6 +1,7 @@
 ---
 title: 생성형AI와 프롬프트 어떻게 사용하고 있나요? 단순하지만 효과적인 생성형AI로 파이썬 100배 즐기기
 type: seminar
+additional_types: [networking]
 start: 2024-07-20 16:00
 end: 2024-07-20 18:00
 price: 10000

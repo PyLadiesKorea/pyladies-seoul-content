@@ -1,6 +1,7 @@
 ---
 title: PyCon KR 2025 참여
 type: conference
+additional_types: [networking]
 start: 2025-08-16 09:30
 end: 2025-08-16 18:00
 location: 서울 동국대학교

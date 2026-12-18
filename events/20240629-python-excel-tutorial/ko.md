@@ -1,6 +1,7 @@
 ---
 title: 'Tutorial: Python으로 엑셀 데이터 다루기'
-type: workshop
+type: tutorial
+additional_types: [workshop]
 start: 2024-06-29 15:00
 end: 2024-06-29 17:00
 price: 15000

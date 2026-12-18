@@ -1,6 +1,7 @@
 ---
 title: '[X Maaya] 일본 IT 업계와 여성 커리어 성장 이야기'
 type: seminar
+additional_types: [networking]
 start: 2025-04-25 19:30
 end: 2025-04-25 22:00
 price: 20000

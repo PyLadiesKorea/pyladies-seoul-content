@@ -1,6 +1,7 @@
 ---
 title: Django 오픈소스 기여 워크샵(Beginner Friendly)
 type: workshop
+additional_types: [tutorial]
 start: 2026-04-25 14:30
 end: 2026-04-25 17:00
 location: 서울시공익활동지원센터 Seoul Public Activities Center

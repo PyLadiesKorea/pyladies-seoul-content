@@ -1,6 +1,6 @@
 ---
 title: 2025 PyLadies Seoul 연말 파티 🥳
-type: seminar
+type: networking
 start: 2025-12-20 13:00
 end: 2025-12-20 16:00
 location: 서울시공익활동지원센터 Seoul Public Activities Center

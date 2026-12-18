@@ -1,6 +1,6 @@
 ---
 title: Monthly Review Meeting
-type: seminar
+type: networking
 start: 2025-03-27 21:00
 end: 2025-03-27 22:30
 location: Seoul

@@ -1,6 +1,7 @@
 ---
 title: 파이콘 한국 2026에서 만난 PyLadies Seoul
 type: conference
+additional_types: [tutorial]
 start: 2026-08-15 14:30
 end: 2026-08-15 14:50
 location: 서울 동국대학교 원흥관

@@ -2,6 +2,7 @@
 title: AI가 내 코드를 대체할까 두렵나요?  JetBrains AI의 Cheuk Ting Ho에게 직접 듣는  '대체되지 않는 개발자'로 살아남는
   법
 type: seminar
+additional_types: [networking]
 start: 2025-11-04 19:00
 end: 2025-11-04 21:00
 location: 동국대 정보문화관P 304호

@@ -81,7 +81,8 @@ related_stories:
 | 필드 | 뜻 | 필수 |
 |------|-----|------|
 | `title` | 한글 제목 | ✅ |
-| `type` | 아래 종류 중 하나 | ✅ |
+| `type` | 대표 행사 유형 한 가지 | ✅ |
+| `additional_types` | 함께 진행하는 다른 유형 목록 | |
 | `start` | 시작 `YYYY-MM-DD HH:MM` (한국시간) | 활동 기록만 있는 경우 생략 |
 | `recorded_on` | 모임 날짜를 모를 때 첫 기록의 날짜 `YYYY-MM-DD`. 목록에는 기록 월만 표시해요. | |
 | `reviews` | 외부 행사 후기와 관련 글 목록 | |
@@ -94,8 +95,23 @@ related_stories:
 | `ladies_exclusive` | 공지에서 여성만 참여할 수 있다고 명시한 행사에만 `true`로 설정 | |
 | `related_stories` | 이 행사와 연결할 스토리 폴더 이름 목록 | |
 
-- **type**: `workshop` `seminar` `tutorial` `study` `bookclub` `networking` `conference` `other`
 - **links 플랫폼**: `meetup` `eventus` `instagram` `twitter` `linkedin`
+
+### 행사 유형 고르기
+
+`ko.md`의 `type`에는 참가자가 주로 하는 활동을 적어요. 한국어와 영어 페이지에서 같은 분류를 사용해요.
+
+- 직접 실습하거나 결과물을 만드는 워크숍은 `workshop`, 진행자를 따라 한 단계씩 배우는 튜토리얼은 `tutorial`이에요.
+- 초청 연사의 강연을 듣는 세미나는 `seminar`, 여러 발표와 프로그램이 열리는 컨퍼런스는 `conference`예요.
+- 서로 알아가고 경험을 나누는 모임은 `networking`, 함께 공부하는 스터디는 `study`, 책을 읽고 토론하는 북클럽은 `bookclub`이에요.
+- 맞는 분류가 없으면 `other`를 써요.
+
+두 가지 형식으로 진행할 때는 `additional_types`에 추가 유형만 적어요. 예를 들어 [Git 워크숍](events/20260321-git-tutorial-workshop/ko.md)은 워크숍과 튜토리얼 양쪽에서 찾을 수 있어요.
+
+```yaml
+type: workshop
+additional_types: [tutorial]
+```
 
 ---
 

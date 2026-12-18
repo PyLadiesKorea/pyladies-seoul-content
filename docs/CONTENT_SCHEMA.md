@@ -1,7 +1,7 @@
 # 콘텐츠 구조 검증 규칙
 
 이 문서는 public 콘텐츠 저장소의 자동 구조 검사 범위를 정의한다. 현재 범위는
-README의 이벤트 번들 작성 규칙 중 폴더 slug와 필수 한국어 파일, 그리고 공개
+README의 이벤트 번들 작성 규칙 중 폴더 slug, 필수 한국어 파일, 행사 유형과 공개
 멤버의 전역 표시 순서 계약이다. 그 밖의 frontmatter 값, 본문과 번역 내용은
 검사하지 않는다.
 
@@ -24,6 +24,12 @@ README의 이벤트 번들 작성 규칙 중 폴더 slug와 필수 한국어 파
 - 위반 시 규칙 ID와 저장소 상대 경로를 출력하고 0이 아닌 상태로 종료한다.
 - pull request와 `main`·`dev` push의 기존 content validation workflow에서
   테스트와 실제 저장소 검사를 실행한다.
+
+### EVENT-TYPE-001 행사 유형
+
+- 행사별 `ko.md`에 대표 유형 `type`을 하나 적는다. `additional_types`는 선택 항목이다.
+- 두 필드에는 README에 있는 유형만 쓰고, 같은 행사의 유형을 중복해서 적지 않는다.
+- 한국어와 영어 사이트 모두 `ko.md`의 분류를 사용한다.
 
 ### MEMBER-ORDER-001 공개 멤버 전역 표시 순서
 
@@ -49,7 +55,8 @@ README의 이벤트 번들 작성 규칙 중 폴더 slug와 필수 한국어 파
 
 | 요구사항 ID | 검증 | 상태 | 남은 일 |
 |---|---|---|---|
-| CONTENT-SCHEMA-001 | `tests/test_validate_content_schema.py`, `scripts/validate_content_schema.py`, `.github/workflows/validate-content.yml`; 현재 42개 번들 scan | Covered | frontmatter와 다른 카테고리는 의도적으로 검사하지 않는다. |
+| CONTENT-SCHEMA-001 | `tests/test_validate_content_schema.py`, `scripts/validate_content_schema.py`, `.github/workflows/validate-content.yml` | Covered | |
+| EVENT-TYPE-001 | `tests/test_event_types.py` | Covered | |
 | MEMBER-ORDER-001 | `tests/test_member_display_order.py`; web `tests/test_models.py`, `tests/test_views.py`, `tests/test_bakery_views.py`, `tests/test_content_roundtrip.py`; paired ko/en 정적 빌드 | Covered | dev 병합 후 고유 배포 URL에서 최종 순서를 재확인한다. |
 
 ## 변경 절차

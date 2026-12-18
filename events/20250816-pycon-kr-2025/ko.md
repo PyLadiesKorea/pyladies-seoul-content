@@ -10,6 +10,8 @@ links:
 - instagram: https://www.instagram.com/p/DMOyOlnSSJP/
 ---
 
+## PyConKR 2025
+
 [파이콘 한국](https://2025.pycon.kr/)은 파이썬 사용자들이 발표와 실습을 통해 서로의 경험을 나누는 컨퍼런스예요. 2025년 8월 15일부터 17일까지 서울 동국대학교에서 열렸어요. PyLadies Seoul은 커뮤니티 부스를 운영하고 참가자들과 함께 점심을 먹는 자리를 마련했어요.
 
 ## 커뮤니티 부스

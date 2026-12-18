@@ -3,6 +3,8 @@ title: PyLadies Seoul at PyCon Korea 2026
 location: Wonheung Hall, Dongguk University, Seoul
 ---
 
+## PyConKR 2026
+
 [PyCon Korea](https://2026.pycon.kr/) brings Python users together for talks, hands-on coding and conversations. The conference took place at Dongguk University in Seoul from August 15 to 17, 2026. PyLadies Seoul ran a booth, hosted PyDrink, gave a talk and co-led a tutorial. Chapter members also joined the Django sprint.
 
 ## Community booth

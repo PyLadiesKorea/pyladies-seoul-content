@@ -8,6 +8,8 @@ image: cover.webp
 published: true
 ---
 
+## PyConJP 2026
+
 [PyCon JP](https://2026.pycon.jp/en/)는 일본 파이썬 커뮤니티가 여는 국제 컨퍼런스예요. 2026년에는 8월 21일과 22일에 히로시마 국제회의장에서 발표와 교류 행사가 열렸고, 23일에는 참가자들이 함께 오픈소스 프로젝트를 개발하는 스프린트가 이어졌어요. PyLadies Seoul은 둘째 날 초청 세션에 참여했어요.
 
 ## 세 도시의 PyLadies 초청 세션

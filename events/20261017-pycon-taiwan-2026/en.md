@@ -3,6 +3,8 @@ title: PyLadies Seoul poster at PyCon Taiwan 2026
 location: Poster P01, 2F, Taipei Medical University, Taiwan
 ---
 
+## PyConTW 2026
+
 [PyCon Taiwan](https://tw.pycon.org/2026/en-us/) is an annual conference organized by Taiwan’s Python community. On October 17 and 18, 2026, speakers and poster presenters shared Python projects and community initiatives at Taipei Medical University. PyLadies Seoul presented a community poster on both days.
 
 ## Presenting our poster

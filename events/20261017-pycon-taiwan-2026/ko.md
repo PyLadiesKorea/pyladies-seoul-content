@@ -14,6 +14,8 @@ related_stories:
   - 20261125-pycon-tw-2026-recap-chy
 ---
 
+## PyConTW 2026
+
 [PyCon Taiwan](https://tw.pycon.org/2026/en-us/)은 대만 파이썬 커뮤니티가 매년 여는 컨퍼런스예요. 2026년 10월 17일과 18일에는 타이베이 의과대학교에서 파이썬을 활용한 프로젝트와 커뮤니티 활동을 발표와 포스터로 소개했어요. PyLadies Seoul은 이틀 동안 커뮤니티 포스터 세션에 참여했어요.
 
 ## 포스터 발표

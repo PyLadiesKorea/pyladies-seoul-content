@@ -3,6 +3,8 @@ title: PyCon KR 2025 Participation
 location: Dongguk University, Seoul
 ---
 
+## PyConKR 2025
+
 [PyCon Korea](https://2025.pycon.kr/) is a conference where Python users learn from each other through talks and hands-on sessions. It took place at Dongguk University in Seoul from August 15 to 17, 2025. PyLadies Seoul ran a community booth and hosted a small lunch for conference attendees.
 
 ## Community booth

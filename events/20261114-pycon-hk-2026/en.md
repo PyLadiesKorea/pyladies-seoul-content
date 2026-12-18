@@ -3,6 +3,8 @@ title: Asian PyLadies panel and booth at PyCon Hong Kong 2026
 location: VTC Auditorium, Hong Kong
 ---
 
+## PyConHK 2026
+
 [PyCon Hong Kong](https://www.pycon.hk/2026/en/) brings Python users together to share projects and experiences running communities. In 2026, talks and booths on November 14 were followed by an open source sprint on November 15. On the first day, PyLadies Seoul joined a panel, hosted a booth and gave talks about our English study group and the upcoming conference in Seoul.
 
 ## A panel with four Asian PyLadies chapters

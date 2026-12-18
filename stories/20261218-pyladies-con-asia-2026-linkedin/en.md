@@ -46,9 +46,9 @@ linkedin_posts:
     summary: Chae took part in a recorded presentation looking back at PyCon Taiwan, PyCon Hong Kong and PyLadies Con Asia, and reflected on what it meant to come together, applaud one another’s talks and share experiences.
 ---
 
-A first-year student found a way to contribute to open source. A speaker gave a first conference talk in English and took questions in Korean.
+On November 29, PyLadies Con Asia 2026 brought Python developers and community organizers from Korea, Japan, Taiwan, Indonesia and across Asia together at Centerfield in Yeoksam, Seoul.
 
-Read 13 LinkedIn posts by 12 attendees, speakers, volunteers and booth organizers who gathered at Centerfield in Yeoksam, Seoul, on November 29. A separate post looks back on the conference at the Seoul chapter’s year-end gathering.
+We collected 13 LinkedIn posts by 12 attendees, speakers, volunteers and booth organizers. A separate post looks back on the conference at the Seoul chapter’s year-end gathering.
 
 <details class="roundup-sources" markdown="1">
 <summary>How we selected and dated the posts</summary>

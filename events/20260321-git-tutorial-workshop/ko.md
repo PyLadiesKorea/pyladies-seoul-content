@@ -11,6 +11,13 @@ links:
 - eventus: https://event-us.kr/pyladies/event/122507
 - twitter: https://x.com/PyladiesSeoul/status/2031173843247837590
 - instagram: https://www.instagram.com/p/DVzhDgakuyN/
+reviews:
+- id: git-tutorial
+  group: review
+  author: 백찬희
+  date: '2026-04-27'
+  url: https://www.linkedin.com/feed/update/urn:li:groupPost:14474270-7454372557845307392/
+  title: 3월 Git 튜토리얼을 열고
 ---
 
 **PyLadies Seoul 깃 튜토리얼 워크샵** **파이레이디스 서울이 세계 여성의 날을 축하해요!**

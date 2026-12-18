@@ -1,6 +1,9 @@
 ---
 title: From volunteer to Seoul organizer at PyLadiesCon 2025
 location: Online, Main Stream
+reviews:
+  outstanding-pylady:
+    title: PyLadies spotlights Hwayoung Cha’s community work
 ---
 
 ## PyLadiesCon 2025

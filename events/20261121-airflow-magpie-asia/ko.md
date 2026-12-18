@@ -6,6 +6,13 @@ end: 2026-11-21 17:00
 location: 서울 엘리스랩 강남
 image: cover.webp
 published: true
+reviews:
+- id: lightning-talk
+  group: related
+  author: 백형준
+  date: '2026-11-23'
+  url: https://www.linkedin.com/posts/vividbaek_apacheairflow-apachemagpie-opensource-ugcPost-7530458646195994624-INXl/
+  title: Airflow 밋업에서 진행한 PyLadies 소개
 ---
 
 Apache Airflow & Magpie Asia Meetup은 아시아의 데이터 엔지니어와 오픈소스 기여자들이 서울에서 만나 데이터 처리 작업을 자동화하고 오픈소스 프로젝트를 운영한 경험을 나누는 자리예요. PyLadies Seoul은 라이트닝 토크로 참여해요.

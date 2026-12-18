@@ -1,6 +1,9 @@
 ---
 title: Introducing PyLadies Seoul at Apache Airflow & Magpie Asia Meetup
 location: Elice Lab Gangnam, Seoul
+reviews:
+  lightning-talk:
+    title: Introducing PyLadies at the Airflow meetup
 ---
 
 Apache Airflow & Magpie Asia Meetup brings data engineers and open source contributors from across Asia to Seoul to discuss workflow automation and project maintenance. PyLadies Seoul gives one of the two lightning talks.

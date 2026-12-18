@@ -1,5 +1,8 @@
 ---
 title: Web Scraping with Generative AI & Python
+reviews:
+  html-tags:
+    title: The fun of hunting for HTML tags while web scraping
 ---
 
 Hello! After the great interest shown in Joeun's web scraping seminar, we've organized a **“Web Scraping Workshop using Python”** where you can practice hands-on and share experiences. In this workshop, you'll have the opportunity to practice web scraping directly on your own laptop.

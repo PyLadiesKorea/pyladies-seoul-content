@@ -1,6 +1,17 @@
 ---
 title: PyLadies Seoul at PyCon Korea 2026
 location: Wonheung Hall, Dongguk University, Seoul
+reviews:
+  seoul-reboot:
+    title: A visitor from Japan hears how PyLadies Seoul started up again
+  pydrink:
+    title: Discovering PyDrink at my first PyCon Korea
+  booth-day-two:
+    title: Day two at the booth and another evening at PyDrink
+  volunteer:
+    title: From attendee to PyLadies Seoul booth volunteer
+  booth-day-one:
+    title: My first day at the PyLadies Seoul booth
 ---
 
 ## PyConKR 2026

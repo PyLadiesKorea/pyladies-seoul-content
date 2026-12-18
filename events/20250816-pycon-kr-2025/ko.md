@@ -8,6 +8,19 @@ image: cover.webp
 published: true
 links:
 - instagram: https://www.instagram.com/p/DMOyOlnSSJP/
+reviews:
+- id: organizer
+  group: review
+  author: Hwayoung Cha
+  date: '2025-08-18'
+  url: https://kr.linkedin.com/posts/hwayoung-cha_from-volunteer-to-organizer-my-second-pycon-activity-7362863297836044288-QjGB
+  title: 자원봉사자에서 운영진으로, 두 번째 파이콘 한국
+- id: booth-photo
+  group: related
+  author: OpenInfra Korea
+  date: '2025-08-18'
+  url: https://forum.openinfra-kr.org/t/openinfra-woven-into-pycon-korea-2025/238
+  title: 파이콘 한국 현장 스케치 속 서울 챕터 부스
 ---
 
 ## PyConKR 2025

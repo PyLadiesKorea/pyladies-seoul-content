@@ -1,6 +1,9 @@
 ---
 title: Asian PyLadies panel and booth at PyCon Hong Kong 2026
 location: VTC Auditorium, Hong Kong
+reviews:
+  hong-kong-panel:
+    title: Sharing PyLadies Seoul’s story of growth in Hong Kong
 ---
 
 ## PyConHK 2026

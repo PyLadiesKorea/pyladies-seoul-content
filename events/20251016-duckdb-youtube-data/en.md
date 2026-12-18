@@ -1,6 +1,9 @@
 ---
 title: 'Practical DuckDB: From Large-Scale YouTube Data to Analysis'
 location: Re:Network, 5F, 47 Teheran-ro 6-gil, Gangnam-gu, Seoul
+reviews:
+  ai-and-python:
+    title: Learning to use AI with Python from Joeun Park
 ---
 
 ## Practical DuckDB

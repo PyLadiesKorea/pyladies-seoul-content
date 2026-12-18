@@ -1,6 +1,19 @@
 ---
 title: PyLadies Seoul poster at PyCon Taiwan 2026
 location: Poster P01, 2F, Taipei Medical University, Taiwan
+reviews:
+  poster-and-pyrun:
+    title: Our Seoul chapter poster, PyRun and PyNight
+    author: Seoyoung Chae
+  taiwan-booth:
+    title: Why presenting our poster made me love PyCon Taiwan
+    author: Yeonwoo Choi
+  manila:
+    title: A Manila speaker meets PyLadies Seoul and Kaohsiung
+  taiwan-team:
+    title: Taiwan’s publicity team looks back on working with Korean communities
+  kaohsiung:
+    title: PyLadies Kaohsiung looks back on PyCon Taiwan
 ---
 
 ## PyConTW 2026

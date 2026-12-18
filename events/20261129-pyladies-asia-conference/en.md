@@ -1,6 +1,12 @@
 ---
 title: PyLadies Con Asia 2026
 location: 18F, Centerfield EAST, Yeoksam, Seoul
+reviews:
+  marimo-single-cell:
+    title: Trying marimo on single-cell data after the talk
+    author: Ka-Kyung Kim
+  volunteering:
+    title: Can I contribute to a community before I’m an expert?
 ---
 
 ## PyLadies Con Asia 2026

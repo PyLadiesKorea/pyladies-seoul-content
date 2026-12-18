@@ -9,6 +9,13 @@ published: true
 related_stories:
   - 20261204-pycon-hk-2026-recap
   - 20261113-pycon-hk-2026-recap-psy
+reviews:
+- id: hong-kong-panel
+  group: review
+  author: Seoyoung Chae
+  date: '2026-11-17'
+  url: https://www.linkedin.com/posts/seoyoung-chae_pyconhongkong-pyconhk2026-python-ugcPost-7528330217606537216-uTOb/
+  title: 홍콩에서 서울 챕터의 성장을 이야기하다
 ---
 
 ## PyConHK 2026

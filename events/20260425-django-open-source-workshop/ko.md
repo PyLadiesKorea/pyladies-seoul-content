@@ -10,6 +10,37 @@ links:
 - meetup: https://www.meetup.com/seoul-pyladies-meetup/events/314142867/
 - twitter: https://x.com/PyladiesSeoul/status/2042394204853416052
 - instagram: https://www.instagram.com/p/DW7malPD9xK/
+reviews:
+- id: quarterly-review
+  group: review
+  author: 1wos
+  date: '2026-05-22'
+  url: https://blog.naver.com/xxiwosxx/224293044807
+  title: 2분기 회고에서 돌아본 장고 기여 워크숍
+- id: first-django-pr
+  group: review
+  author: somi
+  date: '2026-05-21'
+  url: https://somijeong.medium.com/the-hardest-part-of-my-first-django-pr-wasnt-the-code-a219d2c8c7e5
+  title: 첫 Django PR에서 코드보다 어려웠던 일
+- id: django-cms
+  group: review
+  author: Yeri Choi
+  date: '2026-05-07'
+  url: https://www.linkedin.com/posts/yerichoi2003_opensource-django-djangocms-ugcPost-7458127000873041921-Tpdi/
+  title: 워크숍 이후 Django CMS Core 4 한국어 번역을 마치다
+- id: testing
+  group: review
+  author: Dana Kim
+  date: '2026-05-06'
+  url: https://www.linkedin.com/posts/dana-kim-24a547325_%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EA%B8%B0%EC%97%AC-%EC%9B%8C%ED%81%AC%EC%83%B5-%EC%B0%B8%EC%97%AC-%ED%9B%84%EA%B8%B0-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EC%83%9D%ED%83%9C%EA%B3%84%EA%B0%80-%EA%B6%81%EA%B8%88%ED%95%B4%EC%84%9C-pyladies-ugcPost-7457686386255712256-oTMm/
+  title: PR과 테스트, 자동 검증에서 발견한 협업 방식
+- id: outstanding-pylady
+  group: related
+  author: Lynn Root
+  date: '2026-06-01'
+  url: https://pyladies.com/blog/Celebrating-the-Winners-of-the-Outstanding-PyLady-Awards-for-2026/outstanding-pylady-winners/
+  title: 글로벌 PyLadies가 소개한 차화영 님의 활동
 ---
 
 ## Django 오픈소스 기여 첫걸음

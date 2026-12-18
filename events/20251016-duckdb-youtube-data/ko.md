@@ -11,6 +11,13 @@ links:
 - eventus: https://event-us.kr/pyladies/event/113615
 - twitter: https://x.com/PyladiesSeoul/status/1972982923403096372
 - instagram: https://www.instagram.com/p/DPP9DuECAKZ/
+reviews:
+- id: ai-and-python
+  group: related
+  author: Taeeun Kim
+  date: '2026-11-15'
+  url: https://www.linkedin.com/posts/taeeun-%E2%80%8Dkim-10480b283_qzstfmuru-txaqlurtq-qpjtfmuoe-ugcPost-7527694926655016961-NTPg/
+  title: 박조은 님에게 배운 AI 활용과 파이썬
 ---
 
 ## DuckDB 실전 활용

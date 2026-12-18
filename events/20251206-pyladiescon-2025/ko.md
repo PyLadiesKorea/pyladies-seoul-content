@@ -6,6 +6,13 @@ end: 2025-12-06 14:25
 location: 온라인 메인 무대
 image: pyladiescon-2025.jpg
 published: true
+reviews:
+- id: outstanding-pylady
+  group: related
+  author: Lynn Root
+  date: '2026-06-01'
+  url: https://pyladies.com/blog/Celebrating-the-Winners-of-the-Outstanding-PyLady-Awards-for-2026/outstanding-pylady-winners/
+  title: 글로벌 PyLadies가 소개한 차화영 님의 활동
 ---
 
 ## PyLadiesCon 2025

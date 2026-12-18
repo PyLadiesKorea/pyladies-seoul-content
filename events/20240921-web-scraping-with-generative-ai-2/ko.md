@@ -10,6 +10,13 @@ ladies_exclusive: true
 links:
 - meetup: https://www.meetup.com/seoul-pyladies-meetup/events/303214000/
 - instagram: https://www.instagram.com/p/DAKqq67yMVe/
+reviews:
+- id: workshop-diary
+  group: related
+  author: Sophia
+  date: '2024-10-01'
+  url: https://blog.naver.com/rori0911/223602544511
+  title: 9월 21일 웹 스크래핑 프로그램에 다녀온 기록
 ---
 
 조은 님의 웹 스크래핑 세미나에 이어 첫 워크숍에도 많은 분이 관심을 보내 주셨어요. 지난번에 참여하지 못한 분들을 위해 **"Python을 활용한 웹 스크래핑 워크숍"**을 두 번째로 열어요. 각자 노트북으로 직접 웹 스크래핑을 실습해 봐요.

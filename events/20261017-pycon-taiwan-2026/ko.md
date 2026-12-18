@@ -12,6 +12,39 @@ related_stories:
   - 20261109-pycon-tw-2026-recap-pjh
   - 20261110-pycontw-2026-review-luna
   - 20261125-pycon-tw-2026-recap-chy
+reviews:
+- id: poster-and-pyrun
+  group: review
+  author: 채서영 (Seoyoung Chae)
+  date: '2026-11-09'
+  url: https://www.linkedin.com/posts/seoyoung-chae_pycontaiwan-pycontw2026-python-ugcPost-7518201947565211648-yOBz/
+  title: 서울 챕터 포스터 발표와 PyRun, PyNight
+  story: 20261109-pycon-tw-2026-recap-csy
+- id: taiwan-booth
+  group: review
+  author: 최연우 (Yeonwoo Choi)
+  date: '2026-11-09'
+  url: https://www.linkedin.com/posts/yeonwoo-choi-2564ba318_pycon-pyconkr-pyconkorea-ugcPost-7530442907414208512-6yai/
+  title: 포스터 부스에 참여하고 대만 파이콘을 좋아하게 된 이유
+  story: 20261109-pycon-tw-2026-recap-cyw
+- id: manila
+  group: review
+  author: Novelle Estrella
+  date: '2026-11-05'
+  url: https://www.linkedin.com/posts/novelleestrella_pycontaiwan-pycontw2026-python-ugcPost-7524069877624492032-hh_h/
+  title: 마닐라 발표자가 만난 서울과 가오슝 멤버들
+- id: taiwan-team
+  group: related
+  author: Wun Hua Ke
+  date: '2026-12-04'
+  url: https://www.linkedin.com/posts/wun-hua-ke-6b16ab135_pycontw-pycontaiwan-python-ugcPost-7534574641378660352-njbm/
+  title: 대만 홍보팀이 돌아본 한국 커뮤니티와의 교류
+- id: kaohsiung
+  group: related
+  author: PyLadies Kaohsiung
+  date: '2026-10-22'
+  url: https://www.linkedin.com/posts/pyladieshiroshima-ugcPost-7518907652115034112-4TAM/
+  title: 가오슝 챕터가 돌아본 PyCon Taiwan
 ---
 
 ## PyConTW 2026

@@ -13,6 +13,13 @@ linkedin_posts:
     url: https://www.linkedin.com/posts/kakyungkim_pyladiesasia-pyladiesseoul-python-ugcPost-7538281600199847936-Wu2q/
     title: 연구 재현성부터 AI 에이전트 검증까지
     summary: marimo로 연구 결과를 재현하는 방법을 소개했어요. 손글씨를 읽는 실습에서는 사람이 다시 확인할 부분을 어떻게 표시했는지 짚었어요. 도쿄 챕터의 운영 이야기를 듣고 서울 챕터 연말 모임에도 참여했어요.
+    sources:
+    - label: 개인 블로그 원문
+      label_en: Blog (Korean)
+      url: https://kakyungkim.github.io/kr/2026/12/14/pyladies-asia/
+    - label: 영어판 원문
+      label_en: English version
+      url: https://kakyungkim.github.io/en/2026/12/14/pyladies-asia/
   - id: courage
     group: attendee
     author: Wun Hua Ke
@@ -109,12 +116,3 @@ linkedin_posts:
 11월 29일 서울 역삼 센터필드에서 PyLadies Con Asia 2026이 열렸어요. 한국, 일본, 대만, 인도네시아 등 아시아 각지에서 온 파이썬 개발자와 커뮤니티 운영자들이 한자리에 모였어요.
 
 참가자와 연사, 자원봉사자, 부스 운영자 등 12명이 링크드인에 남긴 후기 13편을 모았어요. 서울 챕터 연말 모임에서 이날을 돌아본 글 한 편도 따로 소개해요.
-
-<details class="roundup-sources" markdown="1">
-<summary>후기를 모은 기준과 게시일</summary>
-
-2026년 12월 18일까지 링크드인과 공개 웹 검색에서 찾은 글을 모았어요. 다른 글을 인용하면서 자신의 경험을 덧붙인 글은 포함하고, 사전 홍보와 당일 부스 안내, 단순 공유, 댓글은 제외했어요. 같은 글은 한 번만 셌어요. 비공개 글이나 검색에 나오지 않은 글은 빠졌을 수 있어요.
-
-게시일은 링크드인 게시물 ID로 계산한 한국 시간 기준 추정치예요. 박조은 님의 글에는 행사일이 11월 20일로 적혀 있어요. [공식 시간표](/ko/events/2026/pyladies-con-asia/#timetable)와 Ka-Kyung Kim 님의 후기에서 11월 29일 marimo 발표를 확인해 함께 실었어요.
-
-</details>

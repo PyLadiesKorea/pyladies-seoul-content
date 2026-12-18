@@ -9,6 +9,23 @@ image: cover.webp
 published: true
 links:
 - meetup: https://www.meetup.com/seoul-pyladies-meetup/events/317550305/
+reviews:
+- id: research-retrospective
+  group: review
+  author: 김가경
+  date: '2026-12-15'
+  url: https://kakyungkim.github.io/kr/2026/12/15/pyladies-seoul-retrospective/
+  title: 연말 모임에서 발표한 연구 재현성과 AI 검증
+  sources:
+  - label: 영어판 원문
+    label_en: English version
+    url: https://kakyungkim.github.io/en/2026/12/15/pyladies-seoul-retrospective/
+- id: year-end-recap
+  group: review
+  author: Seoyoung Chae
+  date: '2026-12-06'
+  url: https://www.linkedin.com/posts/seoyoung-chae_pyladies-pyladiesseoul-yearendparty-ugcPost-7535272626278236160-P_on/
+  title: 서울 연말 모임에서 돌아본 대만, 홍콩, 서울 행사
 ---
 
 2026년 12월 5일, 서울 성수동 튜링의 사과에서 오후 2시부터 5시까지 연말 회고 모임을 열어요. 서울 챕터 활동을 돌아보고 각자 기억에 남는 일과 내년에 함께 해 보고 싶은 일을 이야기해요.

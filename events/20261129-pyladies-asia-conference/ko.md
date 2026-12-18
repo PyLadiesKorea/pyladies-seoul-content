@@ -7,6 +7,19 @@ location: 서울 역삼 센터필드 EAST 18층
 price: 20000
 image: cover.webp
 published: true
+reviews:
+- id: marimo-single-cell
+  group: attendee
+  author: 김가경
+  date: '2026-12-15'
+  url: https://kakyungkim.github.io/kr/2026/12/15/marimo-single-cell-qc/
+  title: 발표를 듣고 단일세포 분석에 직접 써 본 marimo
+- id: volunteering
+  group: related
+  author: Alfa Nadhya Maimanah
+  date: '2026-10-30'
+  url: https://www.linkedin.com/posts/alfanadhya_pyladies-pyladiesasiaconinseoul2026-womenintech-share-7521588137941180416-WIRI/
+  title: 전문가가 되기 전에도 커뮤니티에 기여할 수 있을까
 ---
 
 ## PyLadies Con Asia 2026

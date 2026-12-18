@@ -1,6 +1,11 @@
 ---
 title: PyCon KR 2025 Participation
 location: Dongguk University, Seoul
+reviews:
+  organizer:
+    title: From volunteer to organizer at my second PyCon Korea
+  booth-photo:
+    title: A glimpse of the PyLadies Seoul booth at PyCon Korea
 ---
 
 ## PyConKR 2025

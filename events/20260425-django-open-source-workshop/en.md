@@ -1,6 +1,17 @@
 ---
 title: Django Open-Source Contribution Workshop (Beginner Friendly)
 location: Seoul Public Activity Support Center, Meeting Room 1
+reviews:
+  quarterly-review:
+    title: The Django workshop in my second-quarter review
+  first-django-pr:
+    title: The hardest part of my first Django pull request wasn’t the code
+  django-cms:
+    title: Finishing the Korean translation of django CMS Core 4 after the workshop
+  testing:
+    title: How pull requests, tests and automated checks help us work together
+  outstanding-pylady:
+    title: PyLadies spotlights Hwayoung Cha’s community work
 ---
 
 ## Getting started with contributions to Django

@@ -9,6 +9,13 @@ published: true
 links:
 - meetup: https://www.meetup.com/seoul-pyladies-meetup/events/302079182/
 - instagram: https://www.instagram.com/p/C9H304-y5U-/
+reviews:
+- id: python-ai
+  group: review
+  author: 깽필이
+  date: '2024-07-21'
+  url: https://blog.naver.com/gangfeel2/223520066249
+  title: 생성형 AI로 파이썬을 활용한 7월 세미나
 ---
 
 여성 개발자 모임 PyLadies Seoul에서 오늘코드 박조은 님과 함께 생성형 AI와 프롬프트를 활용하는 방법을 알아봐요. 누구나 참여할 수 있어요.

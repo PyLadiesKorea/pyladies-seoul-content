@@ -1,6 +1,11 @@
 ---
 title: April 2025 Book Club
 location: Seoul
+reviews:
+  software-engineering:
+    title: Reading about software engineering with data scientists and developers
+  data-science:
+    title: Asking practitioners about data science at book club
 ---
 
 Hello everyone! We're excited to invite you to our Monthly Book Club for Data Scientists :)

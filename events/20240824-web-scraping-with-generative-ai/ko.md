@@ -9,6 +9,13 @@ published: true
 links:
 - meetup: https://www.meetup.com/seoul-pyladies-meetup/events/302572496/
 - instagram: https://www.instagram.com/p/C-Y6WUsy0dK/
+reviews:
+- id: html-tags
+  group: review
+  author: Ju Young Lim
+  date: '2024-08-27'
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7234128243581181952/
+  title: 웹 스크래핑 실습에서 태그를 찾아낸 재미
 ---
 
 지난번 조은 님의 웹 스크래핑 세미나에 많은 분이 관심을 보내 주셔서 **"Python을 활용한 웹 스크래핑 워크숍"**을 열어요. 각자 노트북으로 웹사이트에서 데이터를 수집해 보고 실습 경험을 나눠요.

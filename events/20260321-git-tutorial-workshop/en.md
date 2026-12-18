@@ -1,6 +1,10 @@
 ---
 title: Git Tutorial Workshop
 location: Gwanak Youth Center 4F, Seminar Room (Sillim)
+reviews:
+  git-tutorial:
+    title: Hosting the March Git tutorial
+    author: Chanhee Baek
 ---
 
 **PyLadies Seoul Git Tutorial Workshop** **Happy International Women's Day!**

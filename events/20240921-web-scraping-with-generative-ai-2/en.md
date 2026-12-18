@@ -1,5 +1,8 @@
 ---
 title: Web Scraping with Generative AI & Python (Part 2)
+reviews:
+  workshop-diary:
+    title: A visit to the September 21 web scraping workshop
 ---
 
 Hello! Following the popular web scraping seminar presented by Joeun, we're excited to announce a hands-on workshop on the same topic.

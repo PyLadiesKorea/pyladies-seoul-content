@@ -6,6 +6,37 @@ end: 2026-08-15 14:50
 location: 서울 동국대학교 원흥관
 image: cover.webp
 published: true
+reviews:
+- id: seoul-reboot
+  group: review
+  author: 鈴木たかのり (takanory)
+  date: '2026-09-25'
+  url: https://gihyo.jp/article/2026/09/pycon-korea-2026
+  title: 일본 참가자가 들은 서울 챕터의 재시작 이야기
+- id: pydrink
+  group: review
+  author: Wun Hua Ke
+  date: '2026-08-20'
+  url: https://www.linkedin.com/posts/wun-hua-ke-6b16ab135_pydrink-pyconkorea-pyconkr-ugcPost-7495878041018052609-Z5QP/
+  title: 첫 파이콘 한국에서 만난 PyDrink
+- id: booth-day-two
+  group: review
+  author: Seoyoung Chae
+  date: '2026-08-17'
+  url: https://www.linkedin.com/posts/seoyoung-chae_pyconkorea2026-pyladiesseoul-pyconkorea-ugcPost-7494916002065887232-0H99/
+  title: 부스 자원봉사 둘째 날과 다시 찾은 PyDrink
+- id: volunteer
+  group: review
+  author: Yeonwoo Choi
+  date: '2026-08-16'
+  url: https://www.linkedin.com/posts/yeonwoo-choi-2564ba318_pycon-pyconkr-pyconkorea-ugcPost-7494703727698903040-x2t5/
+  title: 참가자에서 서울 부스 자원봉사자로
+- id: booth-day-one
+  group: review
+  author: Seoyoung Chae
+  date: '2026-08-15'
+  url: https://www.linkedin.com/posts/seoyoung-chae_pyconkorea2026-pyladiesseoul-pyconkorea-ugcPost-7494377682864865281-Owh3/
+  title: 서울 부스에서 보낸 첫날
 ---
 
 ## PyConKR 2026

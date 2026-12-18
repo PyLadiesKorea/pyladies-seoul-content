@@ -1,6 +1,12 @@
 ---
 title: 2026 PyLadies Seoul Year-End Party
 location: Turing's Apple, Seongsu, Seoul
+reviews:
+  research-retrospective:
+    title: My year-end talk on reproducible research and checking AI-generated citations
+    author: Ka-Kyung Kim
+  year-end-recap:
+    title: Looking back on Taiwan, Hong Kong and Seoul at our year-end gathering
 ---
 
 PyLadies Seoul’s year-end gathering takes place at Turing’s Apple in Seongsu, Seoul, on December 5 from 2 to 5 pm KST. We look back on our chapter’s activities, share personal highlights and talk about what we hope to try together next year.

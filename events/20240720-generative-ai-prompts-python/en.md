@@ -1,5 +1,8 @@
 ---
 title: 'Generative AI & Prompts: 100× More Fun with Python'
+reviews:
+  python-ai:
+    title: July’s seminar on using Python with generative AI
 ---
 
 PyLadies Seoul welcomes everyone to a seminar on generative AI with Joeun Park from Today Code.

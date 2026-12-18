@@ -82,7 +82,9 @@ related_stories:
 |------|-----|------|
 | `title` | 한글 제목 | ✅ |
 | `type` | 아래 종류 중 하나 | ✅ |
-| `start` | 시작 `YYYY-MM-DD HH:MM` (한국시간) | ✅ |
+| `start` | 시작 `YYYY-MM-DD HH:MM` (한국시간) | 활동 기록만 있는 경우 생략 |
+| `recorded_on` | 모임 날짜를 모를 때 첫 기록의 날짜 `YYYY-MM-DD`. 목록에는 기록 월만 표시해요. | |
+| `reviews` | 외부 행사 후기와 관련 글 목록 | |
 | `end` | 종료 시각 | |
 | `location` | 장소 | |
 | `price` | 참가비(원). 무료면 비워둠 | |
@@ -117,6 +119,15 @@ related_events:
 - `date`: 작성일 `YYYY-MM-DD` (목록 정렬용)
 - `related_events`: **관련 이벤트 폴더 이름** 목록. 여기 한 번만 적으면 → 이벤트 페이지엔 "Related Stories", 스토리 페이지엔 "Related Events"가 **자동으로 양방향 표시**돼요.
 - 파일명(폴더명)은 이벤트처럼 `날짜-영문제목` 권장.
+
+### 행사에 외부 후기 연결하기
+
+[스터디 예시](events/20250109-fluent-python-study/ko.md)처럼 행사의 `ko.md`에 `reviews` 목록을 적어요. 각 글에 `id`, `author`, `date`, `title`, `url`을 넣고 `group`으로 구분해요. 직접 참여한 글은 `review`, 짧은 언급은 `related`예요. 발표나 부스 등으로 나눈 모음 글과 함께 보여 줄 때는 아래 분류도 쓸 수 있어요.
+
+- `en.md`의 `reviews`에 같은 `id`를 키로 적고 제목과 필요한 작성자 표기를 번역해요.
+- 영문판이나 연재 글은 같은 항목의 `sources` 목록에 `url`, `label`, `label_en`을 넣어요.
+- [대만 파이콘 예시](events/20261017-pycon-taiwan-2026/ko.md)처럼 이미 등록된 스토리의 링크드인 버전이라면 `story`에 스토리 폴더 이름을 적어요. 스토리가 공개되면 해당 카드 아래에 링크가 붙어요.
+- 날짜가 없는 모임은 `start`와 `end`를 생략하고 `recorded_on`에 첫 활동 기록이 올라온 날짜를 적어요.
 
 ### 링크드인 후기 모음
 

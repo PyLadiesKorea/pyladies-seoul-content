@@ -49,12 +49,3 @@ linkedin_posts:
 On November 29, PyLadies Con Asia 2026 brought Python developers and community organizers from Korea, Japan, Taiwan, Indonesia and across Asia together at Centerfield in Yeoksam, Seoul.
 
 We collected 13 LinkedIn posts by 12 attendees, speakers, volunteers and booth organizers. A separate post looks back on the conference at the Seoul chapter’s year-end gathering.
-
-<details class="roundup-sources" markdown="1">
-<summary>How we selected and dated the posts</summary>
-
-This collection covers posts found through LinkedIn and public web searches through December 18, 2026. We included quotes with personal reflections and counted each post once. We left out promotions, booth announcements, simple reposts and comments. Private posts and posts missing from search results may not appear here.
-
-We estimated publication dates in Korea Standard Time from LinkedIn post IDs. Joeun Park’s post lists November 20 as the event date. The [conference timetable](/en/events/2026/pyladies-con-asia/#timetable) and Ka-Kyung Kim’s recap place the marimo talk at the November 29 event.
-
-</details>

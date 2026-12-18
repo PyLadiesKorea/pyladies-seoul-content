@@ -6,6 +6,19 @@ end: 2026-08-22 12:45
 location: 일본 히로시마 국제회의장 피닉스홀
 image: cover.webp
 published: true
+reviews:
+- id: chapter-logos
+  group: review
+  author: 小山 (AKARI Tech Blog)
+  date: '2026-11-02'
+  url: https://tech.akariinc.co.jp/entry/2026/11/02/192740
+  title: 서울 로고의 땋은 머리와 도쿄 로고의 벚꽃
+- id: joint-session
+  group: review
+  author: k-kamijo
+  date: '2026-09-04'
+  url: https://zenn.dev/deltax/articles/52e428c3d3e534
+  title: 서울, 도쿄, 샌디에이고의 공동 세션을 듣고
 ---
 
 ## PyConJP 2026

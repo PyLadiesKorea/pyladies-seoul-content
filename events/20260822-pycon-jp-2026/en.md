@@ -1,6 +1,11 @@
 ---
 title: Three PyLadies chapters at PyCon JP 2026
 location: Phoenix Hall, International Conference Center Hiroshima, Japan
+reviews:
+  chapter-logos:
+    title: The braids in Seoul’s logo and the cherry blossoms in Tokyo’s
+  joint-session:
+    title: Hearing from Seoul, Tokyo and San Diego in one session
 ---
 
 ## PyConJP 2026

@@ -8,6 +8,19 @@ image: cover.webp
 published: true
 links:
 - meetup: https://www.meetup.com/seoul-pyladies-meetup/events/306487714/
+reviews:
+- id: software-engineering
+  group: review
+  author: 조너굴
+  date: '2025-04-07'
+  url: https://blog.naver.com/jhee0046/223824645218
+  title: 데이터 과학자와 개발자가 함께 읽은 소프트웨어 엔지니어링
+- id: data-science
+  group: review
+  author: hot sauce
+  date: '2025-04-06'
+  url: https://blog.naver.com/untitledworld/223824331476
+  title: 북클럽에서 실무자들에게 물어본 데이터 과학 이야기
 ---
 
 데이터 과학자를 위한 월간 북클럽에 여러분을 초대해요!

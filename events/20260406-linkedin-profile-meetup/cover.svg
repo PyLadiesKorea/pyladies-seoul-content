@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90" width="1280" height="720" shape-rendering="crispEdges">
+  <title>LinkedIn profile meetup</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#ffa9cb"/><stop offset="1" stop-color="#ffe197"/>
+    </linearGradient>
+    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path fill="#d45583" opacity=".22" d="M0 0h1v1H0z"/>
+    </pattern>
+    <path id="spark" d="M4 0h1v3h1v1h3v1H6v1H5v3H4V6H3V5H0V4h3V3h1z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h160v90H0z"/>
+  <path fill="url(#dots)" d="M0 0h160v90H0z"/>
+  <g fill="#fffbea">
+    <use href="#spark" x="14" y="21"/><use href="#spark" x="136" y="15"/>
+    <use href="#spark" x="112" y="75"/><use href="#spark" x="24" y="65"/>
+    <path d="M10 54h2v2h-2zm46-44h2v2h-2zm88 50h2v2h-2z"/>
+  </g>
+  <g fill="#432344">
+    <path opacity=".22" d="M38 23h89v3h3v46h-3v3H38v-3h-3V26h3z"/>
+    <path d="M34 17h89v3h3v48h-3v3H34v-3h-3V20h3z"/>
+    <path fill="#fff5e6" d="M35 19h87v2h2v46h-2v2H35v-2h-2V21h2z"/>
+    <path fill="#ff7eac" d="M35 19h87v2h2v6H33v-6h2z"/>
+    <path fill="#fff1f4" d="M36 19h85v1H36z"/>
+    <path d="M33 26h91v2H33zm4-5h3v3h-3zm6 0h3v3h-3zm6 0h3v3h-3zm63 1h8v2h-8z"/>
+    <path fill="#ffbdd4" d="M39 34h27v28H39z"/>
+    <path d="M46 36h12v2h3v3h2v5h-2v6h-4v2h-9v-2h-5v-6h-2v-5h2v-3h3z"/>
+    <path fill="#ffceaa" d="M49 43h3v2h6v5h-2v2h-7v-2h-2v-5h2z"/>
+    <path d="M49 46h2v2h-2zm6 0h2v2h-2z"/>
+    <path fill="#ed486e" d="M59 38h3v2h2v3h-2v2h-3v-2h-2v-3h2z"/>
+    <path fill="#ffcf50" d="M59 40h3v3h-3z"/>
+    <path d="M48 54h9v1h4v2h2v5H42v-5h2v-2h4z"/>
+    <path fill="#ec5680" d="M48 56h2v2h5v-2h4v2h2v4H44v-4h2v-2h2z"/>
+    <path d="M72 35h29v4H72z"/>
+    <path fill="#a56a83" d="M72 42h22v2H72zm0 7h37v2H72zm0 5h30v2H72zm0 5h20v2H72z"/>
+    <g transform="translate(104 31) scale(.667)">
+      <path fill="#212451" d="M3 1h18v2h2v18h-2v2H3v-2H1V3h2z"/>
+      <path fill="#0b69b5" d="M3 3h18v18H3z"/>
+      <path fill="#fff" d="M5 5h3v3H5zm0 5h3v9H5zm5 0h3v1h1v-1h4v1h1v8h-3v-6h-3v6h-3z"/>
+    </g>
+    <g transform="translate(99 74) rotate(-45)">
+      <path d="M0 0l13-7h34v2h3V5h-3v2H13z"/>
+      <path fill="#ffddad" d="M6 0l8-4v8z"/>
+      <path fill="#ffb43b" d="M14-5h22V5H14z"/>
+      <path fill="#ffeb73" d="M14-5h22v4H14z"/>
+      <path fill="#ae97d3" d="M38-5h3V5h-3z"/>
+      <path fill="#ff82a4" d="M43-5h3v2h2v6h-2v2h-3z"/>
+    </g>
+  </g>
+</svg>

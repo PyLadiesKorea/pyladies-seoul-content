@@ -12,30 +12,35 @@ links:
 - instagram: https://www.instagram.com/p/DIncObuRJaG/
 ---
 
-PyLadies Seoul에서 2025년 첫 오프라인 밋업을 엽니다!
-10년 이상 **PyLadies Tokyo**를 이끌어온 운영진이자
-2024 PyConUS에서 *최고의 PyLadies 상*을 받은 **Maaya상**을 초대하여 함께 맛있는 음식을 먹으며 여러 이야기를 듣고, 네트워킹 자리를 만들 예정입니다.
+PyLadies Seoul에서 2025년 첫 오프라인 밋업을 열어요. 이번에는 10년 이상 **PyLadies Tokyo**를 이끌고 2024 PyCon US에서 *최고의 PyLadies 상*을 받은 **Maaya 님**을 초대해요. 함께 저녁을 먹으며 일본 IT 업계 이야기를 듣고 서로 알아가요.
 
-* 대상: PyLadies, 일본, IT업계에 관심있는 여성 누구나
-* 날짜: 2025년 4월 25일 금요일 7시 30분\~ (약 1시간 30분\~ 2시간 예상)
-* 장소: 헤이그라운드 브릭스 서울숲점 3층 Room 7
-* RSVP에 휴대폰 번호를 적어주시면, 입장하실 수 있는 QR 코드를 발송해 드립니다!
-* 준비물: 네트워킹 시간에 주고 받을 명함 또는 링크드인 프로필
-* 모집 인원 : 선착순 10 \~ 15명
-* 밋업 동안 드실 포케를 드리고자 합니다. *못 드시는 음식 있으시면 RSVP에 적어 주세요 :)*
-* 참가비: 2만원 (토스뱅크 1001-0090-0506 윤수진)
-참가비를 내기 어려운 상황이라면 연락 바랍니다. (seoul@pyladies.com)
+## 밋업 안내
 
-**Maaya상이 공유해줄 토픽**
+- 대상: PyLadies, 일본, IT업계에 관심 있는 여성 누구나
+- 날짜: 2025년 4월 25일 금요일 7시 30분\~ (약 1시간 30분\~ 2시간 예상)
+- 장소: 헤이그라운드 브릭스 서울숲점 3층 Room 7
+- RSVP에 적어 주신 휴대폰 번호로 입장용 QR 코드를 보내 드려요.
+- 준비물: 네트워킹 시간에 주고 받을 명함 또는 링크드인 프로필
+- 모집 인원 : 선착순 10 \~ 15명
+- 밋업에서 함께 먹을 포케를 준비해요. *못 드시는 음식이 있으면 RSVP에 적어 주세요.*
 
-* 일본 IT 업계 문화 소개
-* 일본의 일자리와 면접 이야기
-* 여성들이 기술 행사에서 발표자로 더 많이 참여할 수 있도록 독려하기
-* [Maaya상 링크드인](https://www.linkedin.com/in/maaya-ishida-5486b7109/)
+## Maaya 님과 나눌 이야기
 
-‼️행사는 영어로 진행될 예정이고, 한국어/일본어/영어 셋 중 하나 이상 가능해야 원활한 소통이 가능합니다.
+- 일본 IT 업계 문화 소개
+- 일본의 일자리와 면접 이야기
+- 여성들이 기술 행사에서 발표자로 더 많이 참여할 수 있도록 독려하기
+- [Maaya상 링크드인](https://www.linkedin.com/in/maaya-ishida-5486b7109/)
 
-* 해당 언어를 잘 할 필요는 없습니다.
-* 한국어 번역 자막을 제공할 예정입니다.
-* 프로그래밍 언어 Python은 잘 몰라도 참여 가능합니다.
-* 모든 참가자들은 CoC를 지켜야 합니다. ([https://kit.pyladies.com/en/latest/policies/coc.html](https://kit.pyladies.com/en/latest/policies/coc.html "https://kit.pyladies.com/en/latest/policies/coc.html"))
+## 진행 언어와 참여 안내
+
+밋업은 영어로 진행해요. 한국어, 일본어, 영어 중 한 가지 이상으로 대화할 수 있으면 돼요.
+
+- 유창하지 않아도 괜찮아요.
+- 한국어 번역 자막을 제공해요.
+- 파이썬을 잘 몰라도 참여할 수 있어요.
+- 모든 참가자는 행동강령(CoC)을 지켜 주세요. ([https://kit.pyladies.com/en/latest/policies/coc.html](https://kit.pyladies.com/en/latest/policies/coc.html "https://kit.pyladies.com/en/latest/policies/coc.html"))
+
+## 참가비
+
+- 참가비: 2만원 (토스뱅크 1001-0090-0506 윤수진)
+- 참가비를 내기 어렵다면 따로 문의해 주세요. (seoul@pyladies.com)

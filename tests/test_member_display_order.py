@@ -7,7 +7,6 @@ APPROVED_MEMBER_ORDER = [
     "차화영",
     "백찬희",
     "최혜림",
-    "최예리",
 ]
 
 

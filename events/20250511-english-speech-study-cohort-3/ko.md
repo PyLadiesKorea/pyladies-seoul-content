@@ -4,7 +4,7 @@ type: study
 start: 2025-05-11 20:00
 end: 2025-05-11 22:00
 location: Seoul
-image: cover.webp
+image: english-study-banner.png
 published: true
 links:
 - meetup: https://www.meetup.com/seoul-pyladies-meetup/events/307635884/

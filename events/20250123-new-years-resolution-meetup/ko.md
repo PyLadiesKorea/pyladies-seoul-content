@@ -1,6 +1,6 @@
 ---
 title: 🌱 PyLadies Seoul과 함께하는 2025 새해 다짐 나누고 달성하기 모임
-type: seminar
+type: networking
 start: 2025-01-23 19:30
 end: 2025-01-23 20:30
 price: 5000

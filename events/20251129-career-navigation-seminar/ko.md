@@ -1,6 +1,7 @@
 ---
 title: 'Career Navigation Seminar: 유리천장을 넘어 나만의 길을 찾기'
 type: seminar
+additional_types: [networking]
 start: 2025-11-29 14:00
 end: 2025-11-29 16:00
 location: 용산베르디움프렌즈 101동 지하1층 주고받다(교육장)
